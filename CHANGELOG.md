@@ -2,6 +2,10 @@
 
 What changed in each release of Bowerbird, newest first.
 
+## 2026.12.19.2
+
+- Improvements and bug fixes.
+
 ## 2026.12.19
 
 ### Improved
