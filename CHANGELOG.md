@@ -2,6 +2,20 @@
 
 What changed in each release of Bowerbird, newest first.
 
+## 2026.12.19.3
+
+### Improved
+
+- Switching libraries or ejecting a drive now waits for imports, exports, and Google Drive transfers to stop cleanly before the next library opens.
+- Ejecting or switching libraries during a Google Drive download stops sooner.
+
+### Fixed
+
+- Fixed an issue where files dropped just as an import was finishing could be skipped, including files arriving in watch folders.
+- Fixed an issue where some items moved into an encrypted library could not be opened.
+- Moving items to another library now reports every item that was not moved when the move is interrupted.
+- Bug fixes and stability improvements.
+
 ## 2026.12.19.2
 
 - Improvements and bug fixes.
