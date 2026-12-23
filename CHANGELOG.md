@@ -2,6 +2,19 @@
 
 What changed in each release of Bowerbird, newest first.
 
+## 2026.12.23
+
+### Improved
+
+- Quitting now asks first while items are being moved or copied to another library, or while a folder or video is being exported.
+- Switching libraries while a drive is being ejected now waits for the eject to finish.
+
+### Fixed
+
+- Fixed an issue where some items could be missing from the list when scrolling while it was updating.
+- Fixed an issue where a library could show as disconnected after switching to it during an eject.
+- Bug fixes and stability improvements.
+
 ## 2026.12.19.3
 
 ### Improved
