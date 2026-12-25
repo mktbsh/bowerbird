@@ -2,6 +2,24 @@
 
 What changed in each release of Bowerbird, newest first.
 
+## 2026.12.26
+
+### Improved
+
+- Faster startup, searching, and browsing, with less memory used in large libraries.
+- Rebuilding a library's index takes about half the time.
+- Thumbnail size changes smoothly, and the picture you are looking at stays in place.
+- A simpler filter bar and less text around the window.
+- Switching libraries no longer waits for text recognition to get ready.
+
+### Fixed
+
+- Fixed an issue where libraries could disappear from the app when its settings could not be read.
+- Fixed an issue where newly imported items could be missing from the list.
+- Fixed an issue where a library could fail to open.
+- Fixed errors with very long searches.
+- Bug fixes and stability improvements.
+
 ## 2026.12.23
 
 ### Improved
