@@ -2,6 +2,18 @@
 
 What changed in each release of Bowerbird, newest first.
 
+## 2026.12.28
+
+### New
+
+- Capture Text: select part of the screen and copy the text in it, in English or Japanese, including vertical Japanese. Find it in File ▸ Capture Screen, or give it a global shortcut in Settings ▸ General.
+- Search finds vertical Japanese text in images and scanned PDFs. Existing items are read again in the background after you update.
+
+### Improved
+
+- More accurate text search in images.
+- Smoother browsing in large libraries.
+
 ## 2026.12.26
 
 ### Improved
