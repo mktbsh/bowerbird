@@ -2,6 +2,12 @@
 
 What changed in each release of Bowerbird, newest first.
 
+## 2026.12.28.2
+
+### New
+
+- Capture from the menu bar: click the bird icon to copy text from the screen or capture an area, window or the full screen without leaving the app you are in. You can hide the icon in Settings ▸ General.
+
 ## 2026.12.28
 
 ### New
