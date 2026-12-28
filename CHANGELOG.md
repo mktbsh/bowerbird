@@ -2,6 +2,12 @@
 
 What changed in each release of Bowerbird, newest first.
 
+## 2026.12.29
+
+### Fixed
+
+- Fixed an issue where the app could stop responding right after opening.
+
 ## 2026.12.28.2
 
 ### New
