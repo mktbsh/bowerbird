@@ -2,6 +2,12 @@
 
 What changed in each release of Bowerbird, newest first.
 
+## 2026.12.29.2
+
+### Fixed
+
+- Fixed a crash that could happen when an audio device was connected or disconnected.
+
 ## 2026.12.29
 
 ### Fixed
